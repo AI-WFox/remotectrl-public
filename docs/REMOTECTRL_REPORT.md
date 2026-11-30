@@ -507,7 +507,6 @@ Các test đã được chuẩn bị trong repository nhưng cần nhóm chạy 
 ## Tài liệu căn cứ
 
 - `README.md`
-- `docs/REMOTECTRL_REPORT_CONTEXT.md`
 - `docs/ARCHITECTURE.md`
 - `docs/SECURITY_NOTES.md`
 - `docs/AGENT_DESKTOP.md`
