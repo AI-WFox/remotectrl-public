@@ -7,9 +7,9 @@
 
 <p align="center">
   <a href="https://remotectrl-public-demo.onrender.com/"><img alt="live demo" src="https://img.shields.io/badge/live%20demo-Render-2d7a4e"></a>
-  <img alt="FastAPI" src="https://img.shields.io/badge/gateway-FastAPI-009688">
-  <img alt="React" src="https://img.shields.io/badge/dashboard-React%20%2B%20Vite-1f6f8b">
-  <img alt="Tauri" src="https://img.shields.io/badge/agent-Tauri%202-ffb000">
+  <a href="https://fastapi.tiangolo.com/"><img alt="FastAPI" src="https://img.shields.io/badge/gateway-FastAPI-009688"></a>
+  <a href="https://react.dev/"><img alt="React" src="https://img.shields.io/badge/dashboard-React%20%2B%20Vite-1f6f8b"></a>
+  <a href="https://tauri.app/"><img alt="Tauri" src="https://img.shields.io/badge/agent-Tauri%202-ffb000"></a>
 </p>
 
 # RemoteCtrl
